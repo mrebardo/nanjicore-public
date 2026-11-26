@@ -1,0 +1,81 @@
+# Vercel & Deployment
+.vercel/
+
+# Dependencies & Environments
+node_modules/
+.venv/
+venv/
+env/
+bin/
+book-card/
+cs/
+cs_learn/
+obj/
+__pycache__/
+*.py[cod]
+
+# IDE & Editor
+.vscode/
+.idea/
+
+# Local databases & sensitive runtime files
+*.db
+users.db
+logs/
+output/
+outputs/
+_temp_test_module2/
+
+# Environment variables & secrets
+.env
+.env.*
+*.env
+config.py
+ddddddd.py
+
+# Backups & temporary binaries
+*.bak
+*.exe
+*.zip
+
+# Local Python scripts, bots, learning & Minecraft tools
+*.py
+python библиотеки/
+
+# Local C#, C++ and game projects
+GP/
+*.cs
+*.csproj
+*.sln
+*.cpp
+
+# Pyxel engine & assets
+*.pyxres
+*.pyxapp
+pyxel_examples/
+
+# Local runtime data & generated sfx
+users.json
+finance.json
+mood.csv
+output.txt
+sfx_output/
+tasks/
+templates/
+firebase_config.js
+
+# Local HTML experiments & drafts (not part of website)
+chatgpt.html
+claude.html
+gemini.html
+geomrtry.html
+rffff.html
+song.html
+yt.html
+аааа.html
+в.html
+варька.html
+# Local projects & tools
+1KB9_GitDemo/
+pc_remote/
+project_html/
